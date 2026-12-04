@@ -156,38 +156,14 @@
       </div>
 
       <!-- Linha 3 -->
-      <div class="grid sm:grid-cols-2 gap-6">
-        <div class="space-y-2">
-          <label for="cpf" class="text-sm font-semibold text-gray-700">CPF ou CNPJ</label>
-          <div class="relative">
-              <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                  <i class="fas fa-id-card"></i>
-              </span>
-              <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00"
-                class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200" />
-          </div>
-        </div>
-        <div class="space-y-2">
-          <label for="city" class="text-sm font-semibold text-gray-700">Cidade</label>
-           <div class="relative">
-              <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                  <i class="fas fa-map-marker-alt"></i>
-              </span>
-              <input type="text" id="city" name="city" placeholder="Sua cidade"
-                class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200" />
-           </div>
-        </div>
-      </div>
-
-      <!-- Endereço -->
       <div class="space-y-2">
-        <label for="address" class="text-sm font-semibold text-gray-700">Endereço</label>
+        <label for="city" class="text-sm font-semibold text-gray-700">Cidade</label>
          <div class="relative">
-              <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                  <i class="fas fa-home"></i>
-              </span>
-              <input type="text" id="address" name="address" placeholder="Rua, número - bairro"
-                class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200" />
+            <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                <i class="fas fa-map-marker-alt"></i>
+            </span>
+            <input type="text" id="city" name="city" placeholder="Sua cidade"
+              class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200" />
          </div>
       </div>
 
@@ -217,7 +193,7 @@
               <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
                   <i class="fas fa-bolt"></i>
               </span>
-              <input type="number" id="potencia" name="potencia" placeholder="Ex: 5.5"
+              <input type="number" step="any" min="0" id="potencia" name="potencia" placeholder="Ex: 5.5"
                 class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200" />
            </div>
         </div>
@@ -234,6 +210,13 @@
           class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#FFB700] focus:border-transparent bg-gray-50 focus:bg-white transition-all duration-200 resize-none shadow-sm"
         ></textarea>
       </div>
+
+      <!-- Consentimento (LGPD) -->
+      <label for="consentimento" class="flex items-start gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" id="consentimento" name="consentimento" required
+          class="mt-1 h-4 w-4 accent-[#004C01] flex-shrink-0" />
+        <span>Autorizo a Suntech Solar a usar meus dados (nome, e-mail, telefone e cidade) para entrar em contato sobre este pedido, conforme a LGPD. Para corrigir ou excluir seus dados, escreva para contato@suntechsolar.com.br.</span>
+      </label>
 
       <!-- Botão -->
       <div class="flex flex-col sm:flex-row gap-4 pt-4">
@@ -404,7 +387,7 @@
             <p class="text-blue-200 mt-4">
               João Goulart 2723, Pôrto Velho, RO, Brazil, 76803756
             </p>
-            <p class="text-blue-200 mt-2">Telefone: (69) 99207-7649</p>
+            <p class="text-blue-200 mt-2">Telefone: (69) 99207-7649 · (69) 99912-0530</p>
             <p class="text-blue-200 mt-2">Email: contato@suntechsolar.com.br</p>
           </div>
         </div>
@@ -416,7 +399,7 @@
       </div>
     </footer>
         <!-- JavaScript -->
-    <script src="main.js?v=7" charset="utf-8"></script>
+    <script src="main.js?v=8" charset="utf-8"></script>
   </body>
 
 </html>
