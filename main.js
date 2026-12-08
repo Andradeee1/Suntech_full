@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function () {
       card.className = "bg-white/10 backdrop-blur-sm rounded-lg overflow-hidden hover:bg-white/20 transition-colors";
       card.innerHTML = `
         <div class="h-48 relative">
-          <img src="img/projeto${project.id}.jpg" alt="Projeto ${project.id}" class="w-full h-full object-cover" loading="lazy">
+          <img src="img/projeto-${project.id}.webp" alt="Projeto ${project.id}" class="w-full h-full object-cover" loading="lazy" decoding="async" width="800" height="800">
         </div>
         <div class="p-4">
           <h3 class="font-semibold text-lg mb-1">Projeto em ${project.location}</h3>

@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Suntech Solar - Energia Solar para um Futuro Sustentável</title>
-    <meta name="description" content="Soluções em energia solar para residências, comércios e indústrias" />
+    <title>Solicite seu orçamento | Suntech Solar</title>
+    <meta name="description" content="Energia solar em Porto Velho - RO para residências, comércios e indústrias. Economize na conta de luz: solicite seu orçamento." />
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -24,16 +24,34 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <!-- Custom styles -->
     <link rel="stylesheet" href="styles.css" />
+    <!-- Ícone da aba (favicon) e do atalho no celular -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#004C01" />
+    <!-- Prévia do link no WhatsApp, Facebook, Instagram e Google -->
+    <!-- ATENÇÃO: troque https://ENDERECO-DO-SITE pelo endereço real do site (3 lugares abaixo) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Suntech Solar" />
+    <meta property="og:title" content="Solicite seu orçamento | Suntech Solar" />
+    <meta property="og:description" content="Energia solar em Porto Velho - RO para residências, comércios e indústrias. Economize na conta de luz: solicite seu orçamento." />
+    <meta property="og:url" content="https://ENDERECO-DO-SITE/solicita.html" />
+    <meta property="og:image" content="https://ENDERECO-DO-SITE/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Suntech Solar: energia solar em Porto Velho - RO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ENDERECO-DO-SITE/img/og-image.jpg" />
 </head>
 <body class="flex flex-col min-h-screen">
     <!-- Header -->
     <header class="sticky top-0 z-40 w-full border-b bg-white">
         <div class="container mx-auto px-4 flex h-16 items-center justify-between">
             <div class="flex items-center gap-2">
-                <i class="fas fa-sun text-[#FFB700] text-2xl"></i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
                 <span class="text-xl font-bold">
-                    <a href="index.html"><span class="text-[#FFB700]">Sun</span></a>
-                    <a href="index.html"><span class="text-[#004C01]">Tech</span></a>
+                    <a href="index.html"><span class="text-[#FFB700]">Sun</span><span class="text-[#004C01]">Tech</span></a>
                 </span>
             </div>
             <nav class="hidden md:flex gap-6">
@@ -79,7 +97,7 @@
   <div id="chatbot-box" class="hidden w-80 h-96 bg-white rounded-2xl shadow-xl flex flex-col overflow-hidden border border-gray-200">
     <div class="bg-[#004C01] text-white px-4 py-3 flex justify-between items-center">
       <div class="flex items-center gap-2">
-        <i class="fas fa-sun text-[#FFB700]"></i>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <span class="font-semibold">Suntech Assistente</span>
       </div>
       <button id="chatbot-close" aria-label="Fechar Chat" class="hover:text-[#FFB700]"><i class="fas fa-times"></i></button>
@@ -278,10 +296,9 @@
         <div class="grid md:grid-cols-4 gap-8">
           <div>
             <div class="flex items-center gap-2 mb-4">
-              <i class="fas fa-sun text-[#FFB700] text-2xl"></i>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
               <span class="text-xl font-bold">
-                <span class="text-[#FFB700]">Sun</span>
-                <span class="text-white">Tech</span>
+                <span class="text-[#FFB700]">Sun</span><span class="text-white">Tech</span>
               </span>
             </div>
             <p class="text-blue-200 mb-4">
@@ -399,7 +416,7 @@
       </div>
     </footer>
         <!-- JavaScript -->
-    <script src="main.js?v=8" charset="utf-8"></script>
+    <script src="main.js?v=9" charset="utf-8"></script>
   </body>
 
 </html>

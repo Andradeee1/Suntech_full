@@ -1,0 +1,24 @@
+SUNTECH SOLAR - ATUALIZACAO DA LANDING PAGE (dez/2026)
+
+O que mudou
+- Logo: mesmo sol e mesmo "SunTech" do CRM (cabecalho, rodape e chat).
+- Favicon: icone do sol na aba do navegador e no atalho do celular
+  (favicon.svg, favicon.ico, apple-touch-icon.png, icone-192.png, icone-512.png).
+- Previa do link (WhatsApp, Facebook, Instagram, Google): titulo, descricao e
+  imagem img/og-image.jpg.
+- Imagens em WebP e com nomes simples: de 7,0 MB para 0,9 MB. As fotos abaixo da
+  primeira tela so carregam quando o visitante chega nelas.
+- Removidos: teste.jpg, teste1.1.jpg, teste2.jpg (nao era usada), residencial.png,
+  comercial.jpeg, manutencao.jpeg e projeto1..6.jpg (substituidos pelos .webp).
+
+UM AJUSTE OBRIGATORIO: endereco do site na previa do WhatsApp
+Em index.html e em solicita.html, troque  https://ENDERECO-DO-SITE  pelo endereco
+real do site (ex.: https://www.suntechsolar.com.br), sem barra no final.
+Sao 3 lugares em cada arquivo (og:url, og:image e twitter:image), todos logo
+abaixo do comentario "ATENCAO" no <head>.
+
+Ao publicar
+- Envie a pasta inteira e apague do servidor/GitHub as imagens antigas da lista acima.
+- O WhatsApp guarda a previa antiga por alguns dias. Para testar a nova na hora,
+  cole o link em https://developers.facebook.com/tools/debug/ e clique em
+  "Extrair novamente".

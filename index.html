@@ -9,7 +9,7 @@
     <title>Suntech Solar - Energia Solar para um Futuro Sustentável</title>
     <meta
       name="description"
-      content="Soluções em energia solar para residências, comércios e indústrias"
+      content="Energia solar em Porto Velho - RO para residências, comércios e indústrias. Economize na conta de luz: solicite seu orçamento."
     />
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -32,6 +32,25 @@
     />
     <!-- Custom styles -->
     <link rel="stylesheet" href="styles.css" />
+    <!-- Ícone da aba (favicon) e do atalho no celular -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#004C01" />
+    <!-- Prévia do link no WhatsApp, Facebook, Instagram e Google -->
+    <!-- ATENÇÃO: troque https://ENDERECO-DO-SITE pelo endereço real do site (3 lugares abaixo) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Suntech Solar" />
+    <meta property="og:title" content="Suntech Solar - Energia Solar para um Futuro Sustentável" />
+    <meta property="og:description" content="Energia solar em Porto Velho - RO para residências, comércios e indústrias. Economize na conta de luz: solicite seu orçamento." />
+    <meta property="og:url" content="https://ENDERECO-DO-SITE/" />
+    <meta property="og:image" content="https://ENDERECO-DO-SITE/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Suntech Solar: energia solar em Porto Velho - RO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ENDERECO-DO-SITE/img/og-image.jpg" />
   </head>
   <body class="flex flex-col min-h-screen">
     <!-- Header -->
@@ -40,10 +59,9 @@
         class="container mx-auto px-4 flex h-16 items-center justify-between"
       >
         <div class="flex items-center gap-2">
-          <a href="index.html"><i class="fas fa-sun text-[#FFB700] text-2xl"></i></a>
+          <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></a>
           <span class="text-xl font-bold">
-            <a href="index.html"><span class="text-[#FFB700]">Sun</span></a>
-            <a href="index.html"><span class="text-[#004C01]">Tech</span></a>
+            <a href="index.html"><span class="text-[#FFB700]">Sun</span><span class="text-[#004C01]">Tech</span></a>
           </span>
         </div>
         <nav class="hidden md:flex gap-6">
@@ -140,7 +158,7 @@
   <div id="chatbot-box" class="hidden w-80 h-96 bg-white rounded-2xl shadow-xl flex flex-col overflow-hidden border border-gray-200">
     <div class="bg-[#004C01] text-white px-4 py-3 flex justify-between items-center">
       <div class="flex items-center gap-2">
-        <i class="fas fa-sun text-[#FFB700]"></i>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <span class="font-semibold">Suntech Assistente</span>
       </div>
       <button id="chatbot-close" aria-label="Fechar Chat" class="hover:text-[#FFB700]"><i class="fas fa-times"></i></button>
@@ -165,7 +183,8 @@
       >
         <div class="absolute inset-0 opacity-20">
           <img
-            src="img/teste.jpg"
+            src="img/hero-paineis-solares.webp"
+                fetchpriority="high" decoding="async" width="1600" height="900"
             alt="Painéis solares"
             class="w-full h-full object-cover"
           />
@@ -297,7 +316,8 @@
             >
              <div class="h-48 flex items-center justify-center bg-gray-100">
               <img
-                  src="img/residencial.png"
+                  src="img/servico-residencial.webp"
+                loading="lazy" decoding="async" width="1000" height="456"
                   alt="Instalação Residencial"
                   class="w-full h-full object-cover"
               />
@@ -325,7 +345,8 @@
             >
               <div class="h-48 relative">
                 <img
-                  src="img/comercial.jpeg"
+                  src="img/servico-comercial.webp"
+                loading="lazy" decoding="async" width="1000" height="456"
                   alt="Instalação Comercial"
                   class="w-full h-full object-cover"
                 />
@@ -351,7 +372,8 @@
             >
               <div class="h-48 relative">
                 <img
-                  src="img/manutenção.jpeg"
+                  src="img/servico-manutencao.webp"
+                loading="lazy" decoding="async" width="1000" height="496"
                   alt="Manutenção e Monitoramento"
                   class="w-full h-full object-cover"
                 />
@@ -387,7 +409,8 @@
           <div class="grid lg:grid-cols-2 gap-12 items-center">
             <div class="relative h-[400px] rounded-xl overflow-hidden">
               <img
-                src="img/teste1.1.jpg"
+                src="img/sobre-suntech.webp"
+                loading="lazy" decoding="async" width="1200" height="961"
                 alt="Sobre a Suntech Solar"
                 class="w-full h-full object-cover"
               />
@@ -587,10 +610,9 @@
         <div class="grid md:grid-cols-4 gap-8">
           <div>
             <div class="flex items-center gap-2 mb-4">
-              <i class="fas fa-sun text-[#FFB700] text-2xl"></i>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 inline-block text-[#FFB700]" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
               <span class="text-xl font-bold">
-                <span class="text-[#FFB700]">Sun</span>
-                <span class="text-white">Tech</span>
+                <span class="text-[#FFB700]">Sun</span><span class="text-white">Tech</span>
               </span>
             </div>
             <p class="text-blue-200 mb-4">
@@ -709,6 +731,6 @@
     </footer>
 
     <!-- JavaScript -->
-  <script src="main.js"></script>
+  <script src="main.js?v=9"></script>
   </body>
 </html>
