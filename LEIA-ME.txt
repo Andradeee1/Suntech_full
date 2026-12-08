@@ -11,11 +11,8 @@ O que mudou
 - Removidos: teste.jpg, teste1.1.jpg, teste2.jpg (nao era usada), residencial.png,
   comercial.jpeg, manutencao.jpeg e projeto1..6.jpg (substituidos pelos .webp).
 
-UM AJUSTE OBRIGATORIO: endereco do site na previa do WhatsApp
-Em index.html e em solicita.html, troque  https://ENDERECO-DO-SITE  pelo endereco
-real do site (ex.: https://www.suntechsolar.com.br), sem barra no final.
-Sao 3 lugares em cada arquivo (og:url, og:image e twitter:image), todos logo
-abaixo do comentario "ATENCAO" no <head>.
+Endereco do site na previa: https://suntechsolar.vercel.app (ja preenchido).
+Rodape atualizado para 2026.
 
 Ao publicar
 - Envie a pasta inteira e apague do servidor/GitHub as imagens antigas da lista acima.
